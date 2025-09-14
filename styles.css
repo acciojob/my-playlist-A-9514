@@ -1,1 +1,48 @@
 /*  your css code here. If applicable */
+/* Additional CSS for the body */
+body {
+  background-color: rgb(204, 204, 204);
+  font-family: sans-serif;
+}
+
+/* Styles for headings */
+h1, h2 {
+  text-align: center;
+}
+
+/* Styles for the playlist */
+ul {
+  /* The preview shows the playlist inside a box like the players.
+     We will apply the same style to it for a matching look. */
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 10px;
+  width: 80%;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+li {
+  list-style-type: none;
+  padding: 5px 0; /* Adding some space between song links */
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+/* Styles for video and audio player containers */
+._player_one, ._player_two {
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 10px;
+  width: 80%;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+/* Make the media players fill their containers */
+video, audio {
+  width: 100%;
+}
